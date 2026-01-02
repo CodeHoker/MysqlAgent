@@ -1,0 +1,15 @@
+
+spring:
+  ai:
+    dashscope:
+      api-key: sk-b9c10606d274437ab39cbaece919e91f
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/mysqlagent?useSSL=false&serverTimezone=UTC
+    username: root
+    password: chw@1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  security:
+    user:
+      name: user
+      password: 123456
